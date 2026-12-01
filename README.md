@@ -9,7 +9,7 @@ Dataset: Customer Personality Analysis (Kaggle)
 Primary tools: Python, Pandas, NumPy, Matplotlib, Seaborn,
 Statsmodels and Scikit-learn
 Notebook:
-Marketing_Campaign_Analysis_Colab_No_SQL_Separate_Cells.ipynb
+Marketing_Campaign_Analysis_Colab.ipynb
 1. Project Overview
 This project analyses customer demographics, purchasing behaviour and
 responses to marketing campaigns. The purpose is to turn customer-level
